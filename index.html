@@ -1,593 +1,433 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TwinIsle Digital — AI & Automation for Caribbean Businesses</title>
-  <meta name="description" content="We help Caribbean businesses automate their operations and grow using AI — without needing a tech team. Based in Trinidad & Tobago.">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://twinisle.digital/">
-  <meta property="og:title" content="TwinIsle Digital — AI & Automation for Caribbean Businesses">
-  <meta property="og:description" content="We help Caribbean businesses automate their operations and grow using AI. Based in Trinidad & Tobago.">
-  <meta property="og:url" content="https://twinisle.digital/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TwinIsle Digital | Business Automation &amp; Digital Solutions</title>
+  <meta name="description" content="Helping businesses in Trinidad &amp; Tobago and the Caribbean grow through website development, workflow automation, CRM and AI-powered business solutions.">
+  <link rel="canonical" href="https://www.twinisle.digital/">
+  <meta name="theme-color" content="#07080B">
+
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.twinisle.digital/">
+  <meta property="og:title" content="TwinIsle Digital | Business Automation &amp; Digital Solutions">
+  <meta property="og:description" content="Websites, automation and intelligent business systems for growing businesses in Trinidad &amp; Tobago and the Caribbean.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="TwinIsle Digital — AI & Automation">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <meta name="theme-color" content="#060F1A">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "TwinIsle Digital",
+    "url": "https://www.twinisle.digital/",
+    "email": "hello@twinisle.digital",
+    "areaServed": ["Trinidad and Tobago", "Caribbean"],
+    "address": { "@type": "PostalAddress", "addressCountry": "TT" },
+    "description": "Business automation, website development, CRM and AI solutions for businesses in Trinidad & Tobago and the Caribbean."
+  }
+  </script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<div class="cursor" id="cursor"></div>
-<div class="cursor-ring" id="cursorRing"></div>
-<div class="orb orb-1" aria-hidden="true"></div>
-<div class="orb orb-2" aria-hidden="true"></div>
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="logo" href="/" aria-label="TwinIsle Digital home">twinisle<span class="accent">.</span>digital</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="roll"><span>Menu</span><span>Menu</span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="#solutions">Solutions</a>
+      <a href="#industries">Industries</a>
+      <a href="#work">Work</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-accent btn-sm" href="#contact"><span class="roll"><span>let's talk</span><span>let's talk</span></span></a>
+    </nav>
+  </div>
+</header>
 
-<!-- Animated grid bg -->
-<div class="grid-bg" aria-hidden="true"></div>
+<main id="main">
 
-<!-- ── NAV ── -->
-<nav>
-  <a href="#" class="nav-logo" aria-label="TwinIsle Digital Home">
-    <div class="logo-mark">
-      <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <rect x="4" y="8" width="14" height="14" rx="3" fill="#0F2A44" stroke="#D4AF37" stroke-width="1.2"/>
-        <rect x="18" y="14" width="14" height="14" rx="3" fill="#D4AF37" fill-opacity="0.15" stroke="#D4AF37" stroke-width="1.2"/>
-        <circle cx="18" cy="18" r="3" fill="#D4AF37"/>
-      </svg>
-    </div>
-    <div class="logo-text">
-      <span>TwinIsle</span>
-      <span>Digital</span>
-    </div>
-  </a>
-  <ul class="nav-links" id="navLinks" role="navigation" aria-label="Primary navigation">
-    <li><a href="#services">Services</a></li>
-    <li><a href="#work">Work</a></li>
-    <li><a href="#process">Process</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#cta" class="nav-cta">Book a Free Audit</a></li>
-  </ul>
-  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
-
-<!-- ── HERO ── -->
-<section id="hero" aria-label="Hero">
-  <div class="hero-left">
-    <div class="hero-tag">Based in Trinidad &amp; Tobago</div>
-    <h1 class="hero-h1">Stop doing manually<br>what <em>AI can do</em><br>in seconds.</h1>
-    <p class="hero-sub">We automate Caribbean businesses using AI : saving time, reducing costs, and unlocking growth without needing an in-house tech team.</p>
-    <div class="hero-actions">
-      <a href="#cta" class="btn-primary">Book a Free AI Audit</a>
-      <a href="#services" class="btn-ghost">See What We Automate</a>
-    </div>
-    <div class="hero-stats">
-      <div class="stat-item">
-        <div class="stat-num">15<span>hrs</span></div>
-        <div class="stat-label">Saved per week avg.</div>
+  <!-- 1. Hero -->
+  <section class="hero container">
+    <p class="label">Digital solutions for growing businesses</p>
+    <h1 class="hero-title">Run a smarter business.<br><em>Without</em> the operational headaches.</h1>
+    <div class="hero-bottom">
+      <div class="hero-copy">
+        <p class="hero-sub">Technology that works as hard as you do.</p>
+        <p class="muted">We help businesses streamline operations, capture more customers and eliminate repetitive work through websites, automation and intelligent business systems.</p>
       </div>
-      <div class="stat-item">
-        <div class="stat-num">24<span>/7</span></div>
-        <div class="stat-label">AI works while you sleep</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-num">3<span>×</span></div>
-        <div class="stat-label">Faster response times</div>
+      <div class="hero-actions">
+        <div class="btn-row">
+          <a class="btn btn-light" href="#contact"><span class="roll"><span>Book a Business Assessment →</span><span>Book a Business Assessment →</span></span></a>
+          <a class="text-link" href="#solutions">Explore Our Solutions</a>
+        </div>
+        <p class="small muted">Serving businesses in Trinidad &amp; Tobago and across the Caribbean.</p>
       </div>
     </div>
-  </div>
+  </section>
 
-  <div class="hero-visual" aria-hidden="true">
-    <!-- Animated AI terminal card -->
-    <div class="hero-card hero-card-main">
-      <div class="card-grid-bg"></div>
-      <div class="card-dots">
-        <div class="dot dot-r"></div>
-        <div class="dot dot-y"></div>
-        <div class="dot dot-g"></div>
+  <section class="container" aria-label="How an enquiry flows through an automated workflow">
+    <div class="flow-card">
+      <div class="flow-col">
+        <p class="label-sm">New enquiry</p>
+        <div class="flow-box">
+          <strong>Website form · Real estate</strong>
+          <span class="muted small">"Looking for a 3-bed rental in Chaguanas."</span>
+        </div>
       </div>
-      <div class="card-label">// AI Assistant — Active</div>
-      <div class="terminal-lines">
-        <div class="t-line t-line-1"><span class="t-prompt">›</span> Incoming WhatsApp enquiry</div>
-        <div class="t-line t-line-2"><span class="t-prompt t-ai">AI</span> Generating quote...</div>
-        <div class="t-line t-line-3"><span class="t-prompt t-ai">AI</span> Quote sent in 2.3s ✓</div>
-        <div class="t-line t-line-4"><span class="t-prompt">›</span> Lead captured to CRM ✓</div>
-        <div class="t-cursor">▋</div>
+      <div class="flow-arrow" aria-hidden="true">→</div>
+      <div class="flow-col">
+        <p class="label-sm">Workflow</p>
+        <ul class="flow-steps">
+          <li><span class="dot"></span>Saved to CRM</li>
+          <li><span class="dot"></span>WhatsApp reply sent</li>
+          <li><span class="dot dot-open"></span>Follow-up scheduled</li>
+        </ul>
+      </div>
+      <div class="flow-arrow" aria-hidden="true">→</div>
+      <div class="flow-col">
+        <p class="label-sm">This week</p>
+        <div class="flow-chart" aria-hidden="true">
+          <span style="height:40%"></span><span style="height:55%"></span><span style="height:48%"></span><span style="height:70%"></span><span style="height:62%"></span><span class="hi" style="height:88%"></span>
+        </div>
+      </div>
+      <p class="flow-note">Illustration · sample data</p>
+    </div>
+  </section>
+
+  <section class="container trust" aria-label="What you can expect">
+    <p><span class="num">01</span>Practical business technology.</p>
+    <p><span class="num">02</span>Solutions built around your operations.</p>
+    <p><span class="num">03</span>Ongoing support and partnership.</p>
+  </section>
+
+  <div class="waves" aria-hidden="true">
+    <canvas id="waves"></canvas>
+    <span class="waves-hint">〰 move your cursor to make waves</span>
+  </div>
+
+  <!-- 2. Problems -->
+  <section class="section container" id="problems">
+    <div class="split-head">
+      <p class="label">(the problem)</p>
+      <div class="stack">
+        <h2 class="h2">Your business should be growing, not getting <em>buried in manual work.</em></h2>
+        <p class="lead muted">As your business grows, so do the demands on your time. Managing customer enquiries, following up on leads, processing documents and keeping track of daily operations can quickly become overwhelming.</p>
+        <p class="lead muted">The right technology can simplify these processes, reduce unnecessary work and give you more time to focus on running your business.</p>
       </div>
     </div>
-    <div class="hero-card hero-card-float">
-      <div class="float-label">Time Saved Today</div>
-      <div class="float-value" id="timeSaved">4.2h</div>
-      <div class="float-sub">Across 3 automations ↑</div>
+    <div class="card-grid">
+      <article class="card"><span class="card-num">01</span><h3>Too much manual administration</h3><p class="muted">Repetitive tasks, paperwork and spreadsheets consume valuable working hours.</p></article>
+      <article class="card"><span class="card-num">02</span><h3>Missed enquiries and opportunities</h3><p class="muted">Potential customers slip through the cracks when enquiries aren't properly tracked or followed up.</p></article>
+      <article class="card"><span class="card-num">03</span><h3>Disconnected business systems</h3><p class="muted">Your website, customer records and daily operations don't communicate effectively.</p></article>
+      <article class="card"><span class="card-num">04</span><h3>Limited visibility into performance</h3><p class="muted">Important business information is scattered across different tools, making decisions harder.</p></article>
     </div>
-    <div class="hero-card hero-card-badge">
-      <div class="badge-icon">🇹🇹</div>
-      <div class="badge-text">Caribbean-First AI</div>
-    </div>
-  </div>
-</section>
+    <p class="statement">TwinIsle helps bring these moving parts together through practical digital solutions designed around the way your business operates.</p>
+  </section>
 
-<!-- ── MARQUEE ── -->
-<div class="marquee-wrap" aria-hidden="true">
-  <div class="marquee-track">
-    <div class="marquee-item"><div class="marquee-dot"></div>AI Automation</div>
-    <div class="marquee-item"><div class="marquee-dot"></div>WhatsApp AI</div>
-    <div class="marquee-item"><div class="marquee-dot"></div>Workflow Automation</div>
-    <div class="marquee-item"><div class="marquee-dot"></div>Web Development</div>
-    <div class="marquee-item"><div class="marquee-dot"></div>Lead Generation</div>
-    <div class="marquee-item"><div class="marquee-dot"></div>Systems Integration</div>
-    <div class="marquee-item"><div class="marquee-dot"></div>AI Assistants</div>
-    <div class="marquee-item"><div class="marquee-dot"></div>Process Automation</div>
-    <div class="marquee-item"><div class="marquee-dot"></div>AI Automation</div>
-    <div class="marquee-item"><div class="marquee-dot"></div>WhatsApp AI</div>
-    <div class="marquee-item"><div class="marquee-dot"></div>Workflow Automation</div>
-    <div class="marquee-item"><div class="marquee-dot"></div>Web Development</div>
-    <div class="marquee-item"><div class="marquee-dot"></div>Lead Generation</div>
-    <div class="marquee-item"><div class="marquee-dot"></div>Systems Integration</div>
-    <div class="marquee-item"><div class="marquee-dot"></div>AI Assistants</div>
-    <div class="marquee-item"><div class="marquee-dot"></div>Process Automation</div>
-  </div>
-</div>
+  <!-- 3. Solutions -->
+  <section class="section-light" id="solutions">
+    <div class="container section">
+      <p class="label">(our solutions)</p>
+      <h2 class="h2 h2-xl">Everything your business needs to work <em>smarter.</em></h2>
+      <p class="lead intro">From establishing your online presence to automating everyday operations, we provide practical technology solutions that help businesses operate more efficiently and serve their customers better.</p>
+      <ol class="service-list">
+        <li class="service">
+          <span class="service-num">01</span>
+          <h3>Website Development</h3>
+          <div><p>Build a professional online presence that communicates your brand, showcases your services and turns visitors into enquiries.</p><p class="tags">Business websites · Landing pages · E-commerce · Website maintenance</p></div>
+        </li>
+        <li class="service">
+          <span class="service-num">02</span>
+          <h3>CRM &amp; Lead Management</h3>
+          <div><p>Organize customer information, track enquiries and create structured follow-up processes so fewer opportunities are missed.</p><p class="tags">CRM implementation · Lead tracking · Customer management · Follow-up automation</p></div>
+        </li>
+        <li class="service service-hi">
+          <span class="service-num">03</span>
+          <h3>Business Workflow Automation</h3>
+          <div><p>Reduce repetitive administrative work by connecting your applications and automating everyday business processes.</p><p class="tags">Document automation · Notifications · Approvals · Business integrations</p></div>
+        </li>
+        <li class="service">
+          <span class="service-num">04</span>
+          <h3>AI &amp; Intelligent Assistants</h3>
+          <div><p>Give customers faster access to information and help your team manage enquiries through intelligent assistants and automated communication.</p><p class="tags">AI assistants · Website chatbots · WhatsApp automation · Customer support workflows</p></div>
+        </li>
+        <li class="service">
+          <span class="service-num">05</span>
+          <h3>Business Reporting &amp; Dashboards</h3>
+          <div><p>Turn business data into clear, useful reports that help you understand performance and make informed decisions.</p><p class="tags">Management dashboards · KPI reporting · Data integration · Automated reports</p></div>
+        </li>
+      </ol>
+      <a class="btn btn-dark" href="#contact"><span class="roll"><span>Explore All Solutions →</span><span>Explore All Solutions →</span></span></a>
+    </div>
+  </section>
 
-<!-- ── PROBLEM SECTION ── -->
-<section id="problem" aria-label="The Problem">
-  <div class="problem-header">
-    <div class="section-tag reveal">Sound Familiar?</div>
-    <h2 class="section-h2 reveal reveal-delay-1">Your business is losing<br>hours every single day</h2>
-  </div>
-  <div class="problems-grid">
-    <div class="problem-card reveal">
-      <div class="problem-icon">💬</div>
-      <div class="problem-text">"I spend half my day answering the same WhatsApp questions"</div>
+  <!-- 4. Industries -->
+  <section class="section container" id="industries">
+    <div class="head-row">
+      <div class="stack">
+        <p class="label">(industries)</p>
+        <h2 class="h2">Technology solutions built around <em>your industry.</em></h2>
+      </div>
+      <div class="stack muted">
+        <p>Every business operates differently. That's why we focus on understanding your processes before recommending the right technology.</p>
+        <p>We work with growing businesses across a range of industries.</p>
+      </div>
     </div>
-    <div class="problem-card reveal reveal-delay-1">
-      <div class="problem-icon">📋</div>
-      <div class="problem-text">"We lose leads because nobody follows up fast enough"</div>
+    <div class="card-grid card-grid-3">
+      <article class="card">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 32h32M12 32v-4a12 12 0 0 1 24 0v4M20 17v8M28 17v8M6 36h36"/></svg>
+        <h3>Construction &amp; Contractors</h3><p class="muted">Quotations, customer enquiries, job tracking and administrative automation.</p>
+      </article>
+      <article class="card">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 22 24 9l16 13M12 19v20h24V19M21 39V28h6v11"/></svg>
+        <h3>Real Estate</h3><p class="muted">Lead management, property enquiries and customer follow-ups.</p>
+      </article>
+      <article class="card">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 16h32v22H8zM18 16v-4h12v4M8 26h32"/></svg>
+        <h3>Professional Services</h3><p class="muted">Client onboarding, document workflows and reporting.</p>
+      </article>
+      <article class="card">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 30v-6l5-9h22l5 9v6zM8 30v5h6v-5M34 30v5h6v-5M14 24h20"/></svg>
+        <h3>Automotive &amp; Retail</h3><p class="muted">Customer management, bookings and sales processes.</p>
+      </article>
+      <article class="card">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 24h14v14H8zM26 24h14v14H26zM17 10h14v14H17z"/></svg>
+        <h3>Distribution &amp; Wholesale</h3><p class="muted">Order administration, inventory reporting and process automation.</p>
+      </article>
+      <article class="card">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34h32M11 34a13 13 0 0 1 26 0M24 15v6M20 15h8"/></svg>
+        <h3>Hospitality &amp; Services</h3><p class="muted">Bookings, customer communication and operational workflows.</p>
+      </article>
     </div>
-    <div class="problem-card reveal reveal-delay-2">
-      <div class="problem-icon">📄</div>
-      <div class="problem-text">"Making quotes and invoices manually takes forever"</div>
+    <div class="cta-row">
+      <p class="statement-sm">Don't see your industry listed? We can work with you to identify the right solution for your business.</p>
+      <a class="btn btn-outline" href="#contact"><span class="roll"><span>Discuss Your Business Needs →</span><span>Discuss Your Business Needs →</span></span></a>
     </div>
-    <div class="problem-card reveal reveal-delay-1">
-      <div class="problem-icon">📱</div>
-      <div class="problem-text">"I have no time to post on social media consistently"</div>
-    </div>
-    <div class="problem-card reveal reveal-delay-2">
-      <div class="problem-icon">📊</div>
-      <div class="problem-text">"My staff waste time on data entry that should be automatic"</div>
-    </div>
-    <div class="problem-card reveal reveal-delay-3">
-      <div class="problem-icon">🌙</div>
-      <div class="problem-text">"When I'm not working, the business basically stops"</div>
-    </div>
-  </div>
-  <div class="problem-cta reveal reveal-delay-2">
-    <p class="problem-answer">All of these can be automated. <em>We'll show you how.</em></p>
-    <a href="#cta" class="btn-primary">Book a Free AI Audit</a>
-  </div>
-</section>
+  </section>
 
-<!-- ── SERVICES ── -->
-<section id="services" aria-label="Services">
-  <div class="services-header">
+  <!-- 5. Process -->
+  <section class="section-bordered" id="process">
+    <div class="container section">
+      <div class="split-head">
+        <p class="label">(how we work)</p>
+        <div class="stack">
+          <h2 class="h2">From business challenges to <em>practical solutions.</em></h2>
+          <p class="lead muted">We believe technology should make business simpler, not more complicated. Our approach starts with understanding your needs and delivering solutions that fit your operations.</p>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><span class="step-num accent">01</span><h3>Understand</h3><p class="muted">We learn about your business, identify challenges and understand where improvements can make the biggest difference.</p></li>
+        <li><span class="step-num">02</span><h3>Recommend</h3><p class="muted">We develop a practical solution based on your goals, budget and existing systems.</p></li>
+        <li><span class="step-num">03</span><h3>Implement</h3><p class="muted">We build, configure and integrate the required technology, keeping you informed throughout the process.</p></li>
+        <li><span class="step-num">04</span><h3>Support &amp; Improve</h3><p class="muted">We provide ongoing support and help refine your systems as your business evolves.</p></li>
+      </ol>
+      <div class="cta-row">
+        <p class="statement-sm">No unnecessary complexity. No technology for technology's sake. Just solutions that address real business needs.</p>
+        <a class="btn btn-accent" href="#contact"><span class="roll"><span>Start Your Project →</span><span>Start Your Project →</span></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Work -->
+  <section class="section container" id="work">
+    <div class="head-row">
+      <h2 class="h2 h2-xl">Practical solutions. Real projects. <em>Growing possibilities.</em></h2>
+      <p class="muted">Explore selected projects, digital solutions and initiatives that demonstrate our approach to building useful technology experiences.</p>
+    </div>
+    <div class="bento">
+      <a class="tile tile-feature" href="https://fixittt.com" target="_blank" rel="noopener">
+        <div class="tile-head">
+          <div>
+            <h3 class="tile-title">FixItTT</h3>
+            <p class="muted">A digital service connecting customers with home service providers across Trinidad &amp; Tobago.</p>
+          </div>
+          <span class="pill pill-accent">LIVE ↗</span>
+        </div>
+        <img src="/assets/img/fixittt-home.webp" alt="FixItTT homepage showing a tradesman search by trade and area" width="1389" height="868" loading="lazy">
+      </a>
+      <article class="tile tile-museum">
+        <div class="museum-grid" aria-hidden="true"><span></span><span class="r"></span><span></span><span></span><span></span><span></span><span></span><span class="r"></span></div>
+        <div>
+          <h3 class="tile-title-sm">Museum Digital Experience</h3>
+          <p>Website and digital experience development for a cultural and heritage-focused organization.</p>
+          <span class="pill pill-outline-dark">PORTFOLIO PROJECT</span>
+        </div>
+      </article>
+      <article class="tile tile-dashed">
+        <div class="market-grid" aria-hidden="true"><span class="a"></span><span></span><span></span><span></span><span class="a"></span><span></span></div>
+        <div>
+          <h3 class="tile-title-sm">TwinIsle Market</h3>
+          <p class="muted">An e-commerce initiative exploring online shopping and digital commerce opportunities in Trinidad &amp; Tobago.</p>
+          <span class="pill pill-dashed">IN DEVELOPMENT</span>
+        </div>
+      </article>
+    </div>
+    <a class="btn btn-outline" href="#work"><span class="roll"><span>View Our Work →</span><span>View Our Work →</span></span></a>
+  </section>
+
+  <!-- 7. Why -->
+  <section class="section-light" id="why">
+    <div class="container section why">
+      <div class="stack">
+        <p class="label">(why twinisle)</p>
+        <h2 class="h2">A technology partner that <em>understands business.</em></h2>
+        <p class="lead">Technology investments should solve problems, deliver value and support long-term growth. We focus on understanding your business first, then recommending solutions that make sense.</p>
+      </div>
+      <dl class="why-list">
+        <div><dt>Business-first approach</dt><dd>We focus on your operational challenges and business objectives rather than recommending unnecessary technology.</dd></div>
+        <div><dt>Solutions that work together</dt><dd>We help connect your website, customer management tools and business processes into a more coordinated operation.</dd></div>
+        <div><dt>A long-term partner</dt><dd>Our relationship doesn't have to end when a project is delivered. We offer ongoing support and improvements as your needs change.</dd></div>
+        <div><dt>Practical and scalable technology</dt><dd>We select tools and solutions that fit your current requirements while allowing room for future growth.</dd></div>
+        <div><dt>Caribbean understanding</dt><dd>We understand the importance of practical, accessible technology for businesses operating in the Caribbean market.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 8. Pricing -->
+  <section class="section container" id="pricing">
+    <div class="head-row">
+      <div class="stack">
+        <p class="label">(investment)</p>
+        <h2 class="h2">Solutions that fit your business <em>and your budget.</em></h2>
+      </div>
+      <div class="stack muted">
+        <p>Whether you're establishing your digital presence or looking to improve existing operations, we offer flexible solutions designed around your requirements.</p>
+        <p>The following prices are starting estimates. Final proposals depend on scope, complexity and integrations.</p>
+      </div>
+    </div>
+    <div class="price-grid">
+      <article class="price-card">
+        <h3>Website Development</h3>
+        <p class="price"><span class="label-sm">Starting price</span>TT$4,500</p>
+        <ul><li>Professional business website</li><li>Responsive design</li><li>Essential pages and contact forms</li><li>Basic SEO setup</li></ul>
+        <p class="price-foot">Ideal for businesses establishing their online presence.</p>
+      </article>
+      <article class="price-card">
+        <h3>CRM &amp; Lead Management</h3>
+        <p class="price"><span class="label-sm">Starting price</span>TT$3,500</p>
+        <ul><li>Customer enquiry capture</li><li>Centralized lead tracking</li><li>Notification setup</li><li>Basic follow-up workflow</li></ul>
+        <p class="price-foot">Ideal for businesses looking to organize their sales process.</p>
+      </article>
+      <article class="price-card price-card-hi">
+        <span class="pill pill-dark">Popular solution</span>
+        <h3>Business Workflow Automation</h3>
+        <p class="price"><span class="label-sm">Starting price</span>TT$3,000</p>
+        <ul><li>One business process automated</li><li>Application integrations where supported</li><li>Notifications and workflow configuration</li><li>Testing and handover</li></ul>
+        <p class="price-foot">Ideal for reducing repetitive administrative work.</p>
+      </article>
+      <article class="price-card">
+        <h3>AI &amp; Intelligent Assistants</h3>
+        <p class="price"><span class="label-sm">Starting price</span>TT$4,500</p>
+        <ul><li>Business-specific assistant configuration</li><li>Knowledge base setup</li><li>Customer enquiry handling</li><li>Human escalation</li></ul>
+        <p class="price-foot">Ideal for businesses looking to improve customer communication.</p>
+      </article>
+      <article class="price-card">
+        <h3>Managed Digital Services</h3>
+        <p class="price"><span class="label-sm">Starting price</span>TT$450<small>/mo</small></p>
+        <ul><li>Website maintenance</li><li>Updates and backup monitoring</li><li>Basic technical support</li><li>Ongoing maintenance</li></ul>
+        <p class="price-foot">Ideal for businesses that want reliable ongoing support.</p>
+      </article>
+    </div>
+    <div class="cta-row">
+      <p class="small muted">All prices are indicative starting rates in Trinidad and Tobago dollars. Third-party subscriptions, hosting, API usage and external messaging charges may be billed separately.</p>
+      <a class="btn btn-light" href="#contact"><span class="roll"><span>Request a Custom Quote →</span><span>Request a Custom Quote →</span></span></a>
+    </div>
+  </section>
+
+  <!-- 9. FAQ -->
+  <section class="section-bordered" id="faq">
+    <div class="container section faq">
+      <div class="stack">
+        <p class="label">(faq)</p>
+        <h2 class="h2">Frequently asked <em>questions.</em></h2>
+      </div>
+      <div class="faq-list">
+        <details open><summary>What types of businesses do you work with?<span class="plus" aria-hidden="true">+</span></summary><p>We primarily work with small and medium-sized businesses looking to improve their online presence, streamline operations and make better use of technology. Our solutions are suitable for businesses across several industries.</p></details>
+        <details><summary>Do I need technical knowledge to work with TwinIsle?<span class="plus" aria-hidden="true">+</span></summary><p>No. We manage the technical implementation and explain how your solution works. Our goal is to make technology easier to use, not create additional complexity.</p></details>
+        <details><summary>Can you work with my existing systems?<span class="plus" aria-hidden="true">+</span></summary><p>Where technically feasible, yes. We assess your existing tools and determine whether they can be integrated, improved or should be replaced.</p></details>
+        <details><summary>Do you offer ongoing support after implementation?<span class="plus" aria-hidden="true">+</span></summary><p>Yes. We offer managed services and maintenance arrangements to help keep your systems running and support future improvements.</p></details>
+        <details><summary>How much do your services cost?<span class="plus" aria-hidden="true">+</span></summary><p>Pricing depends on the requirements, complexity and scope of your project. We provide starting prices for common services and prepare tailored proposals following an initial discussion.</p></details>
+        <details><summary>How long does a project take?<span class="plus" aria-hidden="true">+</span></summary><p>Timelines depend on the solution. A straightforward website or automation may take a few weeks, while more complex integrations require additional planning, development and testing.</p></details>
+        <details><summary>Can I request a custom solution?<span class="plus" aria-hidden="true">+</span></summary><p>Absolutely. If your business has a specific operational challenge, we can assess the requirements and recommend a suitable solution.</p></details>
+        <details><summary>Do you work with businesses outside Trinidad &amp; Tobago?<span class="plus" aria-hidden="true">+</span></summary><p>Yes. We are building our services to support businesses across the Caribbean and, where appropriate, international markets.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Contact -->
+  <section class="section-accent" id="contact">
+    <div class="container section">
+      <p class="label label-dark">Let's build a smarter way forward.</p>
+      <h2 class="h2 h2-xxl">Ready to make your business work <em>smarter?</em></h2>
+      <div class="contact-grid">
+        <div class="stack">
+          <p>Whether you want to establish a stronger online presence, automate repetitive tasks or improve how your business operates, TwinIsle Digital can help you identify the right next step.</p>
+          <p>Let's talk about your business, your challenges and how technology can help.</p>
+          <p><strong>Book a complimentary 20-minute business assessment and discover where your business could benefit from practical digital solutions.</strong></p>
+          <p class="small">Prefer to get in touch directly? <a href="https://wa.me/18687896409" data-whatsapp>WhatsApp</a> or <a href="mailto:hello@twinisle.digital">email</a>.</p>
+        </div>
+
+        <form class="contact-form" name="assessment" method="POST" data-netlify="true" netlify-honeypot="company_website" action="/thanks.html">
+          <input type="hidden" name="form-name" value="assessment">
+          <p class="hp"><label>Leave this empty <input name="company_website" tabindex="-1" autocomplete="off"></label></p>
+          <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="f-business">Business name</label><input id="f-business" name="business_name" type="text" autocomplete="organization" required></div>
+          <div class="field"><label for="f-phone">WhatsApp number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 868" required></div>
+          <div class="field"><label for="f-email">Email (optional)</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+          <div class="field field-full"><label for="f-need">What do you need help with?</label>
+            <select id="f-need" name="service" required>
+              <option value="">Choose one</option>
+              <option>Website Development</option>
+              <option>CRM &amp; Lead Management</option>
+              <option>Business Workflow Automation</option>
+              <option>AI &amp; Intelligent Assistants</option>
+              <option>Business Reporting &amp; Dashboards</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <fieldset class="field field-full budget">
+            <legend>Budget (TTD)</legend>
+            <label><input type="radio" name="budget" value="Under 5K">Under $5K</label>
+            <label><input type="radio" name="budget" value="5K-10K">$5K–$10K</label>
+            <label><input type="radio" name="budget" value="10K-20K">$10K–$20K</label>
+            <label><input type="radio" name="budget" value="20K+">$20K+</label>
+            <label><input type="radio" name="budget" value="Not sure" checked>Not sure yet</label>
+          </fieldset>
+          <div class="field field-full"><label for="f-msg">Tell us about your business (optional)</label><textarea id="f-msg" name="message" rows="3"></textarea></div>
+          <button class="btn btn-dark field-full" type="submit"><span class="roll"><span>Book Your Business Assessment →</span><span>Book Your Business Assessment →</span></span></button>
+          <p class="form-status field-full" role="status" aria-live="polite"></p>
+          <p class="small field-full">We only use your details to contact you about your assessment.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
     <div>
-      <div class="section-tag reveal">What We Build</div>
-      <h2 class="section-h2 reveal reveal-delay-1">AI solutions built for<br><em>real Caribbean businesses</em></h2>
+      <p class="footer-name">TwinIsle Digital</p>
+      <p>Trinidad &amp; Tobago · Serving the Caribbean</p>
+      <p>Business Automation. Digital Solutions. Better Operations.</p>
     </div>
-    <p class="section-sub reveal reveal-delay-2">We translate complex AI technology into practical tools that solve the problems your business faces every day.</p>
-  </div>
-  <div class="services-grid">
-    <div class="service-card reveal">
-      <div class="service-num">01</div>
-      <div class="service-icon-wrap">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-      </div>
-      <div class="service-name">WhatsApp<br>AI Assistant</div>
-      <p class="service-desc">An AI that answers customer questions, sends quotes, and books appointments on WhatsApp — 24/7, without you touching your phone.</p>
-      <div class="service-outcome">Saves 10+ hrs/week</div>
-      <span class="service-arrow">→</span>
-    </div>
-    <div class="service-card reveal reveal-delay-1">
-      <div class="service-num">02</div>
-      <div class="service-icon-wrap">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-      </div>
-      <div class="service-name">Lead Follow-Up<br>Automation</div>
-      <p class="service-desc">Automatically capture leads from Facebook, Instagram, or your website and follow up via WhatsApp before they go cold.</p>
-      <div class="service-outcome">3× more conversions</div>
-      <span class="service-arrow">→</span>
-    </div>
-    <div class="service-card reveal reveal-delay-2">
-      <div class="service-num">03</div>
-      <div class="service-icon-wrap">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-      </div>
-      <div class="service-name">Document<br>Automation</div>
-      <p class="service-desc">Quotes, invoices, contracts and proposals generated in seconds — not hours. Branded, accurate, and sent automatically.</p>
-      <div class="service-outcome">From 2 days to 2 minutes</div>
-      <span class="service-arrow">→</span>
-    </div>
-    <div class="service-card reveal reveal-delay-1">
-      <div class="service-num">04</div>
-      <div class="service-icon-wrap">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
-      </div>
-      <div class="service-name">AI-Powered<br>Web Apps</div>
-      <p class="service-desc">Custom platforms and tools built around your workflows — with AI baked in from day one, not bolted on later.</p>
-      <div class="service-outcome">Built to scale with you</div>
-      <span class="service-arrow">→</span>
-    </div>
-    <div class="service-card reveal reveal-delay-2">
-      <div class="service-num">05</div>
-      <div class="service-icon-wrap">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
-      </div>
-      <div class="service-name">Social Media<br>AI System</div>
-      <p class="service-desc">AI generates and schedules your social content weekly — consistent posting without you writing a single caption.</p>
-      <div class="service-outcome">5hrs/week back</div>
-      <span class="service-arrow">→</span>
-    </div>
-    <div class="service-card reveal reveal-delay-3">
-      <div class="service-num">06</div>
-      <div class="service-icon-wrap">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-      </div>
-      <div class="service-name">Automation<br>Retainer</div>
-      <p class="service-desc">Ongoing AI strategy, system monitoring, and new automation builds each month — your business keeps improving without extra effort.</p>
-      <div class="service-outcome">From TT$3,000/month</div>
-      <span class="service-arrow">→</span>
-    </div>
-  </div>
-</section>
-
-<!-- ── WORK ── -->
-<section id="work" aria-label="Selected Work">
-  <div class="work-header reveal">
     <div>
-      <div class="section-tag">Selected Work</div>
-      <h2 class="section-h2">Products we've<br><em>shipped</em></h2>
-    </div>
-    <span class="work-coming-soon">More case studies coming soon</span>
-  </div>
-  <div class="work-grid reveal reveal-delay-1">
-    <div class="work-card work-card--museum">
-      <div class="work-img work-img--museum">
-        <svg viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;position:absolute;inset:0;opacity:0.18">
-          <rect width="120" height="80" fill="#8b6a2a"/>
-          <rect x="10" y="30" width="100" height="45" fill="#f6f1e7" opacity="0.15"/>
-          <polygon points="60,8 10,30 110,30" fill="#f6f1e7" opacity="0.2"/>
-          <rect x="25" y="40" width="15" height="35" fill="#f6f1e7" opacity="0.25"/>
-          <rect x="52" y="40" width="16" height="35" fill="#f6f1e7" opacity="0.25"/>
-          <rect x="80" y="40" width="15" height="35" fill="#f6f1e7" opacity="0.25"/>
-        </svg>
-        <div class="museum-badge">Live Project</div>
-        <div class="museum-icon">🏛️</div>
-      </div>
-      <div class="work-overlay work-overlay--museum">
-        <div class="work-tag">Heritage / Digital Archive</div>
-        <div class="work-title">Khama III Memorial Museum</div>
-        <div class="work-desc">Full institutional digital archive for a national heritage museum in Botswana — built on Omeka S with role-based access control, a custom PDF.js viewer with watermarking and download protection, SMTP registration workflows, and a fully themed frontend.</div>
-        <div class="work-stack">
-          <span>Omeka S</span><span>Apache</span><span>PDF.js</span><span>Ubuntu</span><span>Custom CSS/JS</span>
-        </div>
-        <a href="https://khamaiiimuseum.co.bw/" target="_blank" rel="noopener noreferrer" class="work-link work-link--live">Serowe, Botswana · Est. 1985 ↗</a>
-      </div>
-    </div>
-    <div class="work-grid-right">
-      <div class="work-card work-card-sm">
-        <div class="work-img" style="font-size:40px">🔧</div>
-        <div class="work-overlay">
-          <div class="work-tag">Marketplace / T&T</div>
-          <div class="work-title">FixItTT</div>
-          <div class="work-desc">Trinidad &amp; Tobago's vetted tradesman directory — connecting homeowners with plumbers, electricians, AC techs and more via WhatsApp.</div>
-          <a href="https://fixittt.com/" target="_blank" rel="noopener noreferrer" class="work-link work-link--live">Live at fixittt.com ↗</a>
-        </div>
-      </div>
-      <div class="work-card work-card-sm">
-        <div class="work-img" style="font-size:40px">🛍️</div>
-        <div class="work-overlay">
-          <div class="work-tag">Marketplace / E-Commerce</div>
-          <div class="work-title">TwinIsle Market</div>
-          <div class="work-desc">A full multi-vendor marketplace connecting Trinidad &amp; Tobago vendors with buyers island-wide.</div>
-          <span class="work-link work-link--muted">In Development</span>
-        </div>
-      </div>
+      <p><a href="mailto:hello@twinisle.digital">hello@twinisle.digital</a></p>
+      <p><a href="https://wa.me/18687896409" data-whatsapp>WhatsApp</a></p>
+      <p>© <span id="year">2026</span> TwinIsle Digital</p>
     </div>
   </div>
-</section>
-
-<!-- ── PROCESS ── -->
-<section id="process" aria-label="Our Process">
-  <div class="process-layout">
-    <div>
-      <div class="section-tag reveal">How We Work</div>
-      <h2 class="section-h2 reveal reveal-delay-1">From problem<br>to automated<br><em>in weeks.</em></h2>
-    </div>
-    <div class="process-steps">
-      <div class="process-step reveal">
-        <div class="step-num">01</div>
-        <div>
-          <div class="step-name">Free AI Audit</div>
-          <p class="step-desc">We spend 30 minutes with you, map your workflows, and show you exactly where AI can save you the most time and money. No jargon, no pressure.</p>
-        </div>
-      </div>
-      <div class="process-step reveal reveal-delay-1">
-        <div class="step-num">02</div>
-        <div>
-          <div class="step-name">Design the System</div>
-          <p class="step-desc">We design your automation architecture — which tools, which triggers, which AI models, and how everything connects to your existing setup.</p>
-        </div>
-      </div>
-      <div class="process-step reveal reveal-delay-2">
-        <div class="step-num">03</div>
-        <div>
-          <div class="step-name">Build &amp; Test</div>
-          <p class="step-desc">We build, test, and refine until the system works exactly as promised. You see it working before we hand it over.</p>
-        </div>
-      </div>
-      <div class="process-step reveal reveal-delay-3">
-        <div class="step-num">04</div>
-        <div>
-          <div class="step-name">Launch &amp; Improve</div>
-          <p class="step-desc">We go live, monitor performance, and keep optimising. Most clients see measurable time savings within the first week.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── ABOUT ── -->
-<section id="about" aria-label="About">
-  <div class="about-grid">
-   <div class="about-visual reveal">
-  <div class="about-img-main about-img-map">
-    <img
-      src="tt-map.png"
-      alt="Trinidad and Tobago map"
-      style="width:100%;height:100%;object-fit:cover;border-radius:4px;display:block;"
-    />
-  </div>
-  <div class="about-badge-tl">
-    <div class="about-badge-val" style="font-size:28px;line-height:1;">🇹🇹</div>
-    <div class="about-badge-lbl">Based in <br>Trinidad &amp; Tobago</div>
-  </div>
-  <div class="about-line"></div>
-</div>
-    
-    <div class="about-content">
-      <div class="section-tag reveal">About TwinIsle Digital</div>
-      <h2 class="section-h2 reveal reveal-delay-1">Caribbean roots.<br>Global-standard<br><em>AI solutions.</em></h2>
-      <p class="about-body reveal reveal-delay-2">
-        TwinIsle Digital is an AI and automation studio based in <strong> Trinidad &amp; Tobago</strong>. We help Caribbean businesses stop losing time to manual work and start growing with intelligent systems.
-      </p>
-      <p class="about-body reveal reveal-delay-3">
-        We understand local businesses, local challenges, and local culture — because we live it. And we build to <strong>international standards</strong>, using the same AI tools used by leading companies worldwide — just applied to Caribbean problems.
-      </p>
-      <div class="about-skills reveal reveal-delay-4">
-        <span class="skill-tag">Claude AI</span>
-        <span class="skill-tag">GPT-4</span>
-        <span class="skill-tag">n8n</span>
-        <span class="skill-tag">Make</span>
-        <span class="skill-tag">WhatsApp API</span>
-        <span class="skill-tag">React</span>
-        <span class="skill-tag">Supabase</span>
-        <span class="skill-tag">Node.js</span>
-        <span class="skill-tag">Zapier</span>
-        <span class="skill-tag">WiPay</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── TESTIMONIALS ── -->
-<section id="testimonials" aria-label="Client Testimonials">
-  <div class="section-tag reveal" style="justify-content:center">Client Feedback</div>
-  <h2 class="section-h2 reveal reveal-delay-1" style="text-align:center;max-width:500px;margin:0 auto 8px">What clients<br><em>say about us</em></h2>
-  <div class="testimonials-grid">
-    <div class="testimonial-card reveal">
-      <div class="quote-mark">"</div>
-      <p class="testimonial-text">TwinIsle Digital completely transformed how we handle customer enquiries. We went from spending 3 hours a day on WhatsApp to checking in once in the morning. The AI handles the rest.</p>
-      <div class="testimonial-author">
-        <div class="author-avatar">👩🏽</div>
-        <div>
-          <div class="author-name">Renée Baptiste</div>
-          <div class="author-role">Owner, Chaguanas Fashion Boutique</div>
-        </div>
-      </div>
-    </div>
-    <div class="testimonial-card reveal reveal-delay-1">
-      <div class="quote-mark">"</div>
-      <p class="testimonial-text">Our quote turnaround went from two days to under three minutes. We're closing deals we used to lose simply because we couldn't respond fast enough.</p>
-      <div class="testimonial-author">
-        <div class="author-avatar">👨🏾</div>
-        <div>
-          <div class="author-name">Marcus Williams</div>
-          <div class="author-role">Founder, Local Food Brand</div>
-        </div>
-      </div>
-    </div>
-    <div class="testimonial-card reveal reveal-delay-2">
-      <div class="quote-mark">"</div>
-      <p class="testimonial-text">Finally a T&T developer who thinks beyond just building a website. They helped us automate our entire client intake process. It runs itself now.</p>
-      <div class="testimonial-author">
-        <div class="author-avatar">👩🏾</div>
-        <div>
-          <div class="author-name">Aisha Mohammed</div>
-          <div class="author-role">Director, SME Consulting Firm</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── CTA ── -->
-<section id="cta" aria-label="Contact">
-  <div class="section-tag cta-tag reveal">Let's Work Together</div>
-  <h2 class="cta-h2 reveal reveal-delay-1">Book your free<br><em>AI Audit</em> today.</h2>
-  <p class="cta-sub reveal reveal-delay-2">We'll spend 30 minutes with you, map your biggest time-wasters, and show you exactly what we'd automate first — at no cost, no obligation.</p>
-  <div class="cta-features reveal reveal-delay-2">
-    <div class="cta-feature">
-      <span class="cta-feature-icon">✓</span>
-      <span>30-minute session</span>
-    </div>
-    <div class="cta-feature">
-      <span class="cta-feature-icon">✓</span>
-      <span>No obligation</span>
-    </div>
-    <div class="cta-feature">
-      <span class="cta-feature-icon">✓</span>
-      <span>Clear action plan</span>
-    </div>
-    <div class="cta-feature">
-      <span class="cta-feature-icon">✓</span>
-      <span>T&T focused</span>
-    </div>
-  </div>
-  <div class="cta-actions reveal reveal-delay-3">
-    <a href="mailto:hello@twinisle.digital" class="btn-primary">Book Free AI Audit</a>
-    <a href="https://wa.me/18687896409" class="btn-ghost" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
-  </div>
-</section>
-
-<!-- ── FOOTER ── -->
-<footer>
-  <div class="footer-brand">
-    <a href="#" class="nav-logo" style="margin-bottom:12px">
-      <div class="logo-mark">
-        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <rect x="4" y="8" width="14" height="14" rx="3" fill="#0F2A44" stroke="#D4AF37" stroke-width="1.2"/>
-          <rect x="18" y="14" width="14" height="14" rx="3" fill="#D4AF37" fill-opacity="0.15" stroke="#D4AF37" stroke-width="1.2"/>
-          <circle cx="18" cy="18" r="3" fill="#D4AF37"/>
-        </svg>
-      </div>
-      <div class="logo-text">
-        <span>TwinIsle</span>
-        <span>Digital</span>
-      </div>
-    </a>
-    <p class="footer-tagline">AI &amp; automation for<br>Caribbean businesses.<br>Built in T&amp;T, built to scale.</p>
-  </div>
-  <div>
-    <div class="footer-col-title">Services</div>
-    <ul class="footer-links">
-      <li><a href="#services">WhatsApp AI Assistant</a></li>
-      <li><a href="#services">Lead Automation</a></li>
-      <li><a href="#services">Document Automation</a></li>
-      <li><a href="#services">AI Web Apps</a></li>
-      <li><a href="#services">Automation Retainer</a></li>
-    </ul>
-  </div>
-  <div>
-    <div class="footer-col-title">Products</div>
-    <ul class="footer-links">
-      <li><a href="https://fixittt.com" target="_blank" rel="noopener noreferrer">FixItTT <span style="font-size:10px;color:var(--gold);letter-spacing:.1em;">LIVE</span></a></li>
-      <li><a href="#">TwinIsle Market <span style="font-size:10px;color:var(--gold);letter-spacing:.1em;">SOON</span></a></li>
-      <li><a href="#">TwinIsle Pay <span style="font-size:10px;color:var(--gold);letter-spacing:.1em;">SOON</span></a></li>
-    </ul>
-  </div>
-  <div>
-    <div class="footer-col-title">Contact</div>
-    <ul class="footer-links">
-      <li><a href="mailto:hello@twinisle.digital">hello@twinisle.digital</a></li>
-      <li><a href="https://wa.me/18687896409" target="_blank" rel="noopener noreferrer">WhatsApp Us</a></li>
-      <li>
-        <span style="color:var(--slate);display:inline-flex;align-items:center;gap:8px;">
-          <svg width="22" height="14" viewBox="0 0 22 14" fill="none" xmlns="http://www.w3.org/2000/svg" style="border-radius:2px;flex-shrink:0;">
-            <rect width="22" height="14" fill="#CE1126"/>
-            <polygon points="3,0 9,0 19,14 13,14" fill="#FFFFFF"/>
-            <polygon points="4.5,0 7.5,0 17.5,14 14.5,14" fill="#000000"/>
-          </svg>
-          Proudly Trinidad &amp; Tobago
-        </span>
-      </li>
-    </ul>
-  </div>
-  <div class="footer-bottom">
-    <p class="footer-copy">&copy; 2026 TwinIsle Digital. All rights reserved.</p>
-    <div class="footer-social">
-      <span style="font-size:12px;color:var(--slate);font-style:italic;opacity:0.5;">Social links coming soon</span>
-    </div>
-  </div>
+  <p class="wordmark" aria-hidden="true">twinisle<span class="accent">.</span></p>
 </footer>
 
-  <!-- ── AUDIT MODAL ── -->
-<div class="modal-overlay" id="auditModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-  <div class="modal-card">
-    <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
-
-    <div class="modal-logo">
-      <div class="modal-logo-name">TwinIsle Digital</div>
-      <div class="modal-logo-sub">Free AI Audit</div>
-      <div class="modal-gold-line"></div>
-    </div>
-
-    <div id="modalForm">
-      <h2 class="modal-title" id="modalTitle">Book your free<br><em>30-minute AI Audit</em></h2>
-      <p class="modal-sub">We'll map out exactly what we'd automate first for your business. No cost. No obligation.</p>
-
-      <div class="modal-field">
-        <label for="auditName">Your Name</label>
-        <input type="text" id="auditName" placeholder="e.g. Marcus Williams" autocomplete="name">
-      </div>
-
-      <div class="modal-field">
-        <label for="auditPhone">WhatsApp Number</label>
-        <input type="tel" id="auditPhone" placeholder="e.g. 868 123 4567" autocomplete="tel">
-      </div>
-
-      <div class="modal-field">
-        <label for="auditService">Type of Business</label>
-        <select id="auditService">
-          <option value="" disabled selected>Select your industry</option>
-          <option value="Food & Catering">Food & Catering</option>
-          <option value="Real Estate">Real Estate</option>
-          <option value="Salon & Beauty">Salon & Beauty</option>
-          <option value="Contracting & Trades">Contracting & Trades</option>
-          <option value="Retail">Retail</option>
-          <option value="Medical & Dental">Medical & Dental</option>
-          <option value="Insurance">Insurance</option>
-          <option value="Education & Tutoring">Education & Tutoring</option>
-          <option value="Events & Entertainment">Events & Entertainment</option>
-          <option value="Other">Other</option>
-        </select>
-      </div>
-
-      <button class="modal-btn" id="auditSubmit" onclick="submitAudit()">
-        Book My Free Audit
-      </button>
-
-      <p class="modal-privacy">
-        Your details are only used to contact you about your audit.
-      </p>
-    </div>
-
-    <div class="modal-success" id="modalSuccess">
-      <div class="modal-success-icon">
-        <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
-          <circle cx="32" cy="32" r="30" stroke="#D4AF37" stroke-width="2" fill="rgba(212,175,55,0.1)"/>
-          <path d="M20 32l9 9 15-15" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </div>
-      <h2 class="modal-success-title">You're booked in!</h2>
-      <p class="modal-success-msg">
-        Check your WhatsApp — you'll hear from us
-        <strong style="color:#D4AF37">within 60 seconds.</strong>
-        <br><br>
-        We look forward to showing you what's possible for your business.
-      </p>
-      <button class="modal-btn" onclick="closeModal()" style="margin-top:24px">
-        Close
-      </button>
-    </div>
-  </div>
-</div>
-  
-<script src="main.js"></script>
+<script src="/assets/js/main.js" defer></script>
 </body>
 </html>
